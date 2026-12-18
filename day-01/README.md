@@ -1,10 +1,10 @@
 # Day 1: Linux, users and permissions
 
-What I built: ...
+What I built: A `permissions.sh` script in `day-01/` that creates a `lab` directory with `secret.txt` (`600`) and `shared.txt` (`644`), then prints their symbolic permissions, numeric modes, and login label[cite: 1, 2].
 
-What it printed: ...
+What it printed: `-rw------- secret.txt`, `-rw-r--r-- shared.txt`, numeric permissions `600` and `644`, and `You are logged in as: akashvalarmathy28-gif`.
 
-What I learned: ...
+What I learned: `ls -l` and `chmod` control read, write, and execute access (`600` restricts a file to the owner, `644` lets others read it). Using `chmod 777` is dangerous because every user on the system—including untrusted accounts or compromised processes—can read, overwrite, or execute the file, breaking least privilege[cite: 1, 2].
 
 ![output](output_day1.png)
 
