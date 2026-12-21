@@ -1,10 +1,10 @@
 # Day 2: Networks: IP, ports, services
 
-What I built: ...
+What I built: A Python port scanner (day-02/port_scan.py) that starts a temporary local web server on port 8000, uses the socket module to scan 9 common ports on localhost (127.0.0.1), prints any open ports, and then shuts down the server.
 
-What it printed: ...
+What it printed: It reported checking 9 common ports on 127.0.0.1 and found two open ports—8000 (http-alt) (opened by the script's own web server) and 8080 (http-proxy).   
 
-What I learned: ...
+What I learned:How IP addresses and ports work together (an IP address is like a building and a port is like a door number), which common ports map to standard services (like 22 for SSH, 80 for HTTP, 443 for HTTPS, and 3306 for MySQL), how to check for open ports programmatically in Python, and the importance of only scanning systems I own or have permission to test.
 
 ![output](output_day2.png)
 
