@@ -1,10 +1,10 @@
 # Day 5: File integrity checker
 
-What I built: ...
+What I built:A Python file integrity checker (day-05/integrity.py) with snap and compare functions that generates SHA-256 hashes for files in day-05/watch, saves a baseline snapshot to day-05/baseline.json, simulates editing (config.txt), deleting (old.txt), and adding (backdoor.sh) files, and compares the folder against the baseline to report what changed.
 
-What it printed: ...
+What it printed: It displayed Baseline saved for 3 files, then reported three changes: NEW backdoor.sh, CHANGED config.txt, and DELETED old.txt.
 
-What I learned: ...
+What I learned: Never store plain passwords or unsalted fast hashes; instead, combine a slow hashing function (like PBKDF2 or bcrypt) with a unique random salt—which is why the same password produces two different stored values—and always verify hashes using a constant-time comparison.
 
 ![output](output_day5.png)
 
