@@ -1,10 +1,10 @@
 # Day 4: Passwords and hashing
 
-What I built: ...
+What I built: A Python script (day-04/passwords.py) with hash_password and check_password functions that securely hash passwords using PBKDF2-HMAC-SHA256 (200,000 iterations) with a unique 16-byte random salt and verify them using constant-time comparison (hmac.compare_digest).
 
-What it printed: ...
+What it printed: It showed a stored value length of 97 characters, confirmed that hashing the same password twice produces different stored values (True), verified the right password (True) while rejecting the wrong one (False), and displayed an example plain SHA-256 hash of 'password' (5e884898da280471...) to show how not to store passwords.
 
-What I learned: ...
+What I learned:Never store plain passwords or unsalted fast hashes; instead, combine a slow hashing function (like PBKDF2 or bcrypt) with a unique random salt—which is why the same password produces two different stored values—and always verify hashes using a constant-time comparison.
 
 ![output](output_day4.png)
 
