@@ -1,10 +1,10 @@
 # Day 3: How the web talks: HTTP
 
-What I built: ...
+What I built: A Python script (day-03/headers.py) that sends a test GET request to the local practice app, prints the HTTP status code and response headers, and checks for 5 missing security headers.
 
-What it printed: ...
+What it printed: It returned Status: 200 OK with three headers (Content-Type: text/html; charset=utf-8, Content-Length: 136, and Vary: Cookie) and reported 5 missing security headers: Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Strict-Transport-Security, and Referrer-Policy
 
-What I learned: ...
+What I learned: How HTTP requests return responses with status codes, how security headers like Content-Security-Policy and X-Frame-Options protect a website, and how to inspect headers on a live site using curl -I
 
 ![output](output_day3.png)
 
