@@ -1,10 +1,10 @@
 # Day 6: OWASP Top 10 and your lab
 
-What I built: ...
+What I built: I wrote a short Python script (day-06/owasp_map.py) that safely visits each page of the practice app using app.test_client() and matches every route with the OWASP Top 10 (2021) risk I should test on it.
 
-What it printed: ...
+What it printed: All five pages returned a 200 status code: /login mapped to A03 Injection (SQL) and A07 Identification and authentication failures, /search?q=pen to A03 Injection (XSS: input shown as HTML), /comments to A03 Injection (stored XSS), /admin to A01 Broken access control, and / to A05 Security misconfiguration (headers, debug). At the bottom, it also pointed out that the code itself has A02 Cryptographic failures (plain passwords) and a secret key written right into app.py.
 
-What I learned: ...
+What I learned: The OWASP Top 10 covers the most common web app risks, and mapping each page to the specific risk you plan to test makes checking an app a lot more organized. It was also a good reminder to stick strictly to my own laptop and this practice app, and not scan or attack sites I don't own.
 
 ![output](output_day6.png)
 
